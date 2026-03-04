@@ -1,14 +1,119 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>골프원 아카데미 | 주니어 골프 교육 No.1</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Pretendard Font for modern typography -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <a href="#" class="logo">GOLF <span>1</span> ACADEMY</a>
+        <nav>
+            <ul>
+                <li><a href="#philosophy">철학</a></li>
+                <li><a href="#expertise">전문성</a></li>
+                <li><a href="#system">시스템</a></li>
+                <li><a href="#contact">상담하기</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <span class="hero-badge">English Education No.1 Junior Golf</span>
+            <h1 class="text-gradient">공만 치는 아이가 아닌,<br>성장을 디자인합니다.</h1>
+            <p>JLPGA 우승 경험과 JTBC 미디어프로의 전문성으로<br>우리 아이의 미래를 설계하는 골프원 아카데미입니다.</p>
+            <div style="margin-top: 3rem;">
+                <a href="#contact" class="btn btn-primary">지금 상담 신청하기</a>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section id="philosophy">
+            <h2 style="text-align: center;">Our Philosophy</h2>
+            <div class="grid-3">
+                <philosophy-card 
+                    icon="🌱"
+                    title="성장을 디자인하다" 
+                    description="단순히 스윙을 가르치는 것이 아닙니다. 골프를 통해 아이의 신체적, 정서적 성장을 체계적으로 설계합니다.">
+                </philosophy-card>
+                <philosophy-card 
+                    icon="🌐"
+                    title="글로벌 교육 No.1" 
+                    description="영어 교육 도시의 환경에 맞춘 글로벌 스탠다드 교육. 주니어 골프 교육의 새로운 기준을 제시합니다.">
+                </philosophy-card>
+                <philosophy-card 
+                    icon="🤝"
+                    title="5년의 신뢰" 
+                    description="이미 수많은 학부모님이 증명해주셨습니다. 5년간 쌓아온 브랜딩과 신뢰로 보답합니다.">
+                </philosophy-card>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="expertise">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+                <div>
+                    <h2 class="text-gradient">Professional Expertise</h2>
+                    <p style="margin-bottom: 2rem; font-size: 1.1rem; color: #666;">
+                        비교할 수 없는 경력이 증명하는 확실한 실력 향상. <br>
+                        검증된 프로에게 직접 배우는 프리미엄 레슨입니다.
+                    </p>
+                    <div style="display: grid; gap: 1rem;">
+                        <expertise-item label="Tournament Career" value="JLPGA (일본여자프로골프) 우승 경력"></expertise-item>
+                        <expertise-item label="Media Presence" value="JTBC 레슨스튜디오 출연 미디어프로"></expertise-item>
+                        <expertise-item label="Specialization" value="인지도 높은 전문 미디어프로의 직강"></expertise-item>
+                    </div>
+                </div>
+                <div class="card" style="padding: 0;">
+                    <!-- Placeholder for professional image -->
+                    <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&q=80&w=800" alt="Golf Lesson" style="width: 100%; height: auto; display: block;">
+                </div>
+            </div>
+        </section>
+
+        <!-- System Section -->
+        <section id="system">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2 class="text-gradient">Scientific System: CAPTO</h2>
+                <p>눈대중이 아닌 데이터로 증명합니다. 세계적인 퍼팅 분석 시스템 CAPTO 도입.</p>
+            </div>
+            <div class="card">
+                <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <h3>정밀한 퍼팅 분석</h3>
+                        <p>CAPTO 시스템을 통해 스트로크, 가속도, 페이스 각도 등 미세한 차이를 데이터로 시각화하여 완벽한 퍼팅을 완성합니다.</p>
+                    </div>
+                    <div style="flex: 1; min-width: 300px; background: var(--secondary); color: white; padding: 2rem; border-radius: 12px;">
+                        <p style="font-style: italic;">"데이터 기반의 전문성은 대형 업체도 따라올 수 없는 골프원만의 경쟁력입니다."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="contact" style="text-align: center; background: var(--bg-alt); border-radius: 24px; margin: 4rem auto;">
+            <h2>우리 아이의 특별한 시작,<br>지금 상담하세요.</h2>
+            <p style="margin-bottom: 2.5rem;">5년의 역사가 증명하는 주니어 골프의 명가, 골프원 아카데미가 함께합니다.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="tel:010-0000-0000" class="btn btn-primary">전화 상담하기</a>
+                <a href="#" class="btn" style="background: var(--secondary); color: white;">카카오톡 문의</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+            <p>&copy; 2026 Golf 1 Academy. All rights reserved.</p>
+            <p>제주특별자치도 영어교육도시 내 위치</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
