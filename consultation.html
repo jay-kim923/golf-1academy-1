@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>온라인 상담 신청 | 나다예 골프 아카데미</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <style>
+        .consultation-container {
+            max-width: 800px;
+            margin: var(--spacing-lg) auto;
+            padding: 2rem;
+            background: #fff;
+            border-radius: 24px;
+            box-shadow: var(--shadow-lifted);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+        }
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid oklch(0% 0 0 / 0.1);
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+        .checkbox-item input {
+            width: auto;
+        }
+        .submit-area {
+            text-align: center;
+            margin-top: 3rem;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">나다예 <span>골프</span> 아카데미</a>
+    </header>
+
+    <main>
+        <section>
+            <a href="index.html" class="back-link">← 메인으로 돌아가기</a>
+            <h1 class="text-gradient">온라인 상담 신청</h1>
+            <p>궁금하신 내용을 남겨주시면 정성을 다해 답변해 드리겠습니다.</p>
+
+            <div class="consultation-container">
+                <form id="consultationForm">
+                    <div class="form-group">
+                        <label for="name">성함 *</label>
+                        <input type="text" id="name" name="name" placeholder="성함을 입력해주세요" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">연락처 *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>관심 프로그램 (중복 선택 가능)</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="가족필드"> 가족과 함께 필드</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="100타깨기"> 100타 깨기</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="비거리"> 비거리 증진</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="주니어"> 주니어 입시/엘리트</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="싱글"> 싱글 도전</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="퍼팅"> 퍼팅 분석</label>
+                            <label class="checkbox-item"><input type="checkbox" name="program" value="숏게임"> 숏게임 레슨</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>레슨 가능 시간 (중복 선택 가능)</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-item"><input type="checkbox" name="lesson-time" value="평일오전"> 평일 오전</label>
+                            <label class="checkbox-item"><input type="checkbox" name="lesson-time" value="평일오후"> 평일 오후</label>
+                            <label class="checkbox-item"><input type="checkbox" name="lesson-time" value="평일저녁"> 평일 저녁</label>
+                            <label class="checkbox-item"><input type="checkbox" name="lesson-time" value="주말오전"> 주말 오전</label>
+                            <label class="checkbox-item"><input type="checkbox" name="lesson-time" value="주말오후"> 주말 오후</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">골프 구력</label>
+                        <select id="experience" name="experience">
+                            <option value="입문">입문 (신규)</option>
+                            <option value="1년미만">1년 미만</option>
+                            <option value="1-3년">1년 ~ 3년</option>
+                            <option value="3-5년">3년 ~ 5년</option>
+                            <option value="5년이상">5년 이상</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="call-time">전화 통화 가능 시간</label>
+                        <input type="text" id="call-time" name="call-time" placeholder="예: 평일 오후 2시 이후, 오전 10시~12시 등">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">문의 내용</label>
+                        <textarea id="message" name="message" rows="5" placeholder="궁금하신 내용을 자유롭게 적어주세요"></textarea>
+                    </div>
+
+                    <div class="submit-area">
+                        <button type="submit" class="btn btn-lead" style="max-width: 100%;">상담 신청 보내기</button>
+                        <p style="font-size: 0.8rem; margin-top: 1rem; color: #888;">* 신청 시 담당 프로가 확인 후 순차적으로 연락 드립니다.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top: 5rem;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem; padding: 0 2rem;">
+            <div>
+                <p>&copy; 2026 나다예 골프 아카데미. All rights reserved.</p>
+            </div>
+            <p>제주특별자치도 영어교육도시 내 위치</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('consultationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('상담 신청이 완료되었습니다. 확인 후 빠른 시일 내에 연락드리겠습니다.');
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>
